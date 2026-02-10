@@ -1,0 +1,45 @@
+{
+  "styles": [
+    {
+      "name": "grito",
+      "fontFamily": "Impact",
+      "fontWeight": "bold",
+      "sizeRange": [56, 112],
+      "colors": ["#CC2200", "#FF4400", "#FFCC00"],
+      "rotationRange": [-8, 8],
+      "opacity": 1.0,
+      "probability": 0.15
+    },
+    {
+      "name": "proclama",
+      "fontFamily": "Georgia",
+      "fontWeight": "bold",
+      "sizeRange": [28, 52],
+      "colors": ["#FFFFFF", "#F0E6D2", "#DDCCAA"],
+      "rotationRange": [-5, 5],
+      "opacity": 0.95,
+      "probability": 0.30
+    },
+    {
+      "name": "murmullo",
+      "fontFamily": "Courier New",
+      "fontWeight": "normal",
+      "sizeRange": [12, 22],
+      "colors": ["#888888", "#666666", "#999977"],
+      "rotationRange": [-3, 3],
+      "opacity": 0.45,
+      "probability": 0.25
+    },
+    {
+      "name": "carne",
+      "fontFamily": "Times New Roman",
+      "fontWeight": "normal",
+      "sizeRange": [18, 36],
+      "colors": ["#CC8844", "#AA6633", "#DDAA77", "#EE9955"],
+      "rotationRange": [-6, 6],
+      "opacity": 0.8,
+      "probability": 0.30
+    }
+  ],
+  "background": "#0D0D0F"
+}
