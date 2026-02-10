@@ -1,0 +1,18 @@
+{
+  "name": "swyggon",
+  "version": "1.0.0",
+  "description": "Grafiti tipográfico sobre paredes poligonales — Monte Carlo text filling",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.11.0"
+  }
+}
