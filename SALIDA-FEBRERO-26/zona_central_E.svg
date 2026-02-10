@@ -1,0 +1,1940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="2130" height="2130"
+     viewBox="0 0 2130 2130">
+  <defs>
+    <clipPath id="wall-clip">
+      <polygon points="40.96,40.96 2088.96,40.96 2088.96,2088.96 40.96,2088.96" />
+    </clipPath>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="100%" height="100%" fill="#0D0D0F" />
+
+  <!-- Borde del polígono -->
+  <path d="M40.96,40.96 L2088.96,40.96 L2088.96,2088.96 L40.96,2088.96 Z" fill="none" stroke="#444" stroke-width="2" />
+
+  <!-- Texto recortado al polígono -->
+  <g clip-path="url(#wall-clip)">
+    <text
+      transform="translate(807.08,500.44) rotate(-0.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Comuna de París</text>
+    <text
+      transform="translate(840.25,1875.79) rotate(0.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >República</text>
+    <text
+      transform="translate(975.29,2022.57) rotate(0.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >cuerpos apilados en</text>
+    <text
+      transform="translate(90.45,1492.18) rotate(3.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un fusil</text>
+    <text
+      transform="translate(809.49,915.84) rotate(0.5)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="34"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Y después escriben su obituario para</text>
+    <text
+      transform="translate(1669.98,1308.92) rotate(-2.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="35"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >bit</text>
+    <text
+      transform="translate(1207.03,1298.99) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un cuerpo. Debajo de cada cuerpo hay</text>
+    <text
+      transform="translate(341.56,966.96) rotate(1.5)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="35"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >litio, manos de obrero en la</text>
+    <text
+      transform="translate(836.02,718.05) rotate(-4.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="29"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No existe la nube. La nube es un</text>
+    <text
+      transform="translate(437.04,1549.86) rotate(-4.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="41"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la luz en</text>
+    <text
+      transform="translate(1581.84,1024.38) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que nadie</text>
+    <text
+      transform="translate(1541.08,1466.84) rotate(1.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="42"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >cobra trescientos mil dólares</text>
+    <text
+      transform="translate(271.46,1927.64) rotate(3.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Cada transistor es una decisión</text>
+    <text
+      transform="translate(473.21,836.07) rotate(0.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Estas no son utopías. Son tecnologías probadas.</text>
+    <text
+      transform="translate(540.21,1135.51) rotate(1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de carne pueden</text>
+    <text
+      transform="translate(533.48,1804.80) rotate(1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El 90% del tráfico</text>
+    <text
+      transform="translate(1457.44,283.17) rotate(-1.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="40"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >código está abierto.</text>
+    <text
+      transform="translate(953.51,1380.28) rotate(-1.4)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="43"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >es el más fuerte ni</text>
+    <text
+      transform="translate(353.88,1325.68) rotate(-1.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >enemigo prefiere que lo veas como tragedia.</text>
+    <text
+      transform="translate(1335.55,1213.55) rotate(2.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="31"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hay mil entradas al ámbito donde</text>
+    <text
+      transform="translate(1309.24,1267.40) rotate(3.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="32"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >saludaste al disco</text>
+    <text
+      transform="translate(1785.72,1989.51) rotate(-0.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >sabías, no había problema. Pero sí había</text>
+    <text
+      transform="translate(803.18,1772.02) rotate(-2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >nombre en</text>
+    <text
+      transform="translate(1860.35,240.01) rotate(-4.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="39"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >poder.</text>
+    <text
+      transform="translate(1134.40,1980.30) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No queremos mandar.</text>
+    <text
+      transform="translate(538.31,590.99) rotate(-0.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se descubre. Se inventa. El</text>
+    <text
+      transform="translate(1060.28,1423.96) rotate(4.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="45"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Heredamos y transmitimos. Ahora</text>
+    <text
+      transform="translate(489.20,1201.27) rotate(-5.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="24"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >F.A.R.O.</text>
+    <text
+      transform="translate(819.33,1924.54) rotate(2.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Frente Anarquista de Resistencia Ontológica.</text>
+    <text
+      transform="translate(1254.20,467.17) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >suelo, desde la nave industrial con</text>
+    <text
+      transform="translate(1727.02,71.73) rotate(0.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="28"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Comuna de París no &quot;fracasó&quot;. Fue</text>
+    <text
+      transform="translate(1659.30,1032.00) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Española no &quot;cayó&quot;. Fue</text>
+    <text
+      transform="translate(802.99,1038.91) rotate(0.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="28"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >semana de mayo de 1871. Los cuerpos</text>
+    <text
+      transform="translate(1101.99,1106.40) rotate(2.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="41"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Hawker Hunter sobre La Moneda. El presidente muerto</text>
+    <text
+      transform="translate(1769.01,441.42) rotate(1.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Los futuros no mueren de muerte</text>
+    <text
+      transform="translate(770.57,795.53) rotate(3.3)"
+      font-family="Impact"
+      font-weight="bold"
+      font-size="62"
+      fill="#FFCC00"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Debajo de cada bit hay un átomo</text>
+    <text
+      transform="translate(272.49,131.29) rotate(3.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="30"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >cemento fresco</text>
+    <text
+      transform="translate(201.69,477.13) rotate(1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >gravedad no</text>
+    <text
+      transform="translate(440.56,1647.54) rotate(-3.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="32"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de L&apos;Hospitalet y el coltán de Kivu están</text>
+    <text
+      transform="translate(1781.14,1253.43) rotate(3.1)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="21"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Cinco capas de abstracción diseñadas para que</text>
+    <text
+      transform="translate(1545.06,1620.92) rotate(-3.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="31"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >decisión geopolítica</text>
+    <text
+      transform="translate(407.78,1263.42) rotate(0.4)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="34"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en</text>
+    <text
+      transform="translate(1793.43,895.53) rotate(2.7)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="34"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >territorial con</text>
+    <text
+      transform="translate(326.73,1480.57) rotate(-2.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="20"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >La tragedia consuela. Nosotros</text>
+    <text
+      transform="translate(1288.44,1695.81) rotate(-3.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los</text>
+    <text
+      transform="translate(1384.16,535.51) rotate(2.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="44"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tres se hacen dos se hace uno, y</text>
+    <text
+      transform="translate(1479.85,980.37) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >La tragedia es inevitable. La política se</text>
+    <text
+      transform="translate(1258.87,1613.46) rotate(0.9)"
+      font-family="Impact"
+      font-weight="bold"
+      font-size="59"
+      fill="#CC2200"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la tragedia: en la tragedia</text>
+    <text
+      transform="translate(928.57,187.47) rotate(-5.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="24"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >saludaste</text>
+    <text
+      transform="translate(643.45,1265.64) rotate(4.2)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="50"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >pasar.</text>
+    <text
+      transform="translate(660.45,1522.26) rotate(-0.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >queremos</text>
+    <text
+      transform="translate(361.54,903.29) rotate(3.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="47"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >poder. Queremos que</text>
+    <text
+      transform="translate(1215.04,1044.46) rotate(2.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se</text>
+    <text
+      transform="translate(1682.11,735.35) rotate(1.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="47"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mis hijos</text>
+    <text
+      transform="translate(1202.50,1161.20) rotate(-2.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="41"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >alguna</text>
+    <text
+      transform="translate(980.36,1255.98) rotate(0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Los futuros no se cierran. Se</text>
+    <text
+      transform="translate(1851.37,1195.70) rotate(0.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >&quot;cayó&quot;. Fue</text>
+    <text
+      transform="translate(768.62,115.61) rotate(-2.7)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="45"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >semana de mayo de 1871. Los cuerpos apilados</text>
+    <text
+      transform="translate(713.46,1212.83) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >natural. Los matan. Y</text>
+    <text
+      transform="translate(1069.02,1705.17) rotate(-0.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="50"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de abstracción diseñadas para que nadie</text>
+    <text
+      transform="translate(987.08,1311.34) rotate(3.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="31"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en carne</text>
+    <text
+      transform="translate(1751.33,1904.69) rotate(2.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Mutualismo. Apoyo mutuo. Consejos</text>
+    <text
+      transform="translate(349.09,402.35) rotate(-5.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="25"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Estas no son utopías. Son</text>
+    <text
+      transform="translate(956.45,1796.55) rotate(-3.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >es un capítulo</text>
+    <text
+      transform="translate(1829.73,1633.02) rotate(2.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="43"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ni el mejor ni</text>
+    <text
+      transform="translate(1325.03,1930.25) rotate(-3.7)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la tragedia: en</text>
+    <text
+      transform="translate(990.28,471.69) rotate(4.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="28"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de sol, una sombra</text>
+    <text
+      transform="translate(878.65,302.25) rotate(0.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="21"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se pierde un</text>
+    <text
+      transform="translate(1498.36,858.19) rotate(1.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Te fuiste</text>
+    <text
+      transform="translate(367.84,491.75) rotate(3.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="50"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >a</text>
+    <text
+      transform="translate(799.71,2025.17) rotate(-5.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >visto</text>
+    <text
+      transform="translate(677.43,1988.58) rotate(-1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No sabemos a dónde vamos. Preguntando caminamos.</text>
+    <text
+      transform="translate(1448.91,1552.67) rotate(-4.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="25"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no se predice. Se construye.</text>
+    <text
+      transform="translate(1552.36,693.07) rotate(-1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >las llamas me injuriaron, generosos y nobles mis</text>
+    <text
+      transform="translate(231.24,1758.09) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >escribimos desde el suelo, desde</text>
+    <text
+      transform="translate(1571.11,1399.24) rotate(-7.8)"
+      font-family="Impact"
+      font-weight="bold"
+      font-size="93"
+      fill="#FF4400"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >11 de</text>
+    <text
+      transform="translate(1037.98,339.49) rotate(1.2)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="51"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >San Francisco cobra trescientos mil dólares</text>
+    <text
+      transform="translate(1315.85,885.52) rotate(-0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mutuo. Consejos rotativos. Mandato revocable. Consenso asambleario.</text>
+    <text
+      transform="translate(359.97,1440.21) rotate(4.1)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="29"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >son utopías. Son</text>
+    <text
+      transform="translate(1163.41,267.24) rotate(2.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hay exactamente una salida del laberinto pero que</text>
+    <text
+      transform="translate(524.57,1417.08) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >a dónde vamos.</text>
+    <text
+      transform="translate(1827.43,659.65) rotate(1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >descubre. Se inventa. El futuro no se espera.</text>
+    <text
+      transform="translate(1276.79,1512.75) rotate(-1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="22"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Si furiosas las llamas me injuriaron, generosos y</text>
+    <text
+      transform="translate(1388.71,597.13) rotate(4.2)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="29"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >siempre tuvieron los que no tienen: la</text>
+    <text
+      transform="translate(1371.46,435.37) rotate(0.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="23"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Los futuros no</text>
+    <text
+      transform="translate(350.49,647.35) rotate(-0.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Computar cuesta cuerpos.</text>
+    <text
+      transform="translate(1882.95,989.20) rotate(3.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El código está abierto. Contribuye.</text>
+    <text
+      transform="translate(1580.67,1824.51) rotate(-0.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="34"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >La privacidad no se &quot;pierde&quot; como</text>
+    <text
+      transform="translate(198.16,169.29) rotate(-2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hay mil entradas al</text>
+    <text
+      transform="translate(965.43,1843.33) rotate(-5.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="29"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de un mundo perceptivo</text>
+    <text
+      transform="translate(1555.04,1751.19) rotate(1.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="32"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No queremos mandar</text>
+    <text
+      transform="translate(1336.74,990.54) rotate(0.4)"
+      font-family="Impact"
+      font-weight="bold"
+      font-size="71"
+      fill="#CC2200"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >pueblo, y que</text>
+    <text
+      transform="translate(1332.50,2018.14) rotate(-0.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El futuro no se descubre. Se</text>
+    <text
+      transform="translate(1379.57,158.21) rotate(-3.8)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="52"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el coltán de Kivu están en</text>
+    <text
+      transform="translate(420.15,241.43) rotate(-2.4)"
+      font-family="Impact"
+      font-weight="bold"
+      font-size="93"
+      fill="#CC2200"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >nadie mire</text>
+    <text
+      transform="translate(1052.19,645.68) rotate(-3.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >transistor es una</text>
+    <text
+      transform="translate(255.11,1603.86) rotate(-2.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >luchan por el siglo XXI. Una está grabada</text>
+    <text
+      transform="translate(766.20,66.83) rotate(-3.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="35"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la</text>
+    <text
+      transform="translate(901.75,1472.01) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="41"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >paz ni</text>
+    <text
+      transform="translate(1125.64,397.94) rotate(1.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="20"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >una autoiniciación: el abandono</text>
+    <text
+      transform="translate(451.44,695.85) rotate(-2.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Debajo de cada bit hay un átomo</text>
+    <text
+      transform="translate(1501.34,1164.83) rotate(0.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="33"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y quién no,</text>
+    <text
+      transform="translate(429.44,1049.85) rotate(-3.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >República Española no &quot;cayó&quot;. Fue</text>
+    <text
+      transform="translate(1858.88,139.25) rotate(-1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >geopolítica</text>
+    <text
+      transform="translate(1638.04,1305.51) rotate(1.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="29"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >arquitectura que luchan por el</text>
+    <text
+      transform="translate(924.17,1756.42) rotate(2.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Te remuerde las entrañas no</text>
+    <text
+      transform="translate(1986.73,854.37) rotate(2.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="26"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que el</text>
+    <text
+      transform="translate(380.58,1375.03) rotate(-1.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="37"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Debajo de cada bit hay un</text>
+    <text
+      transform="translate(799.56,187.62) rotate(2.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="44"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >coltán</text>
+    <text
+      transform="translate(504.29,1805.60) rotate(-0.8)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="44"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Computar cuesta cuerpos.</text>
+    <text
+      transform="translate(572.31,537.11) rotate(5.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Te fuiste</text>
+    <text
+      transform="translate(1493.75,2038.21) rotate(-4.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="23"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no había</text>
+    <text
+      transform="translate(591.71,1159.35) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >una sociedad muerta, lista para pudrirse, dispuesta</text>
+    <text
+      transform="translate(1275.16,1983.99) rotate(4.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que</text>
+    <text
+      transform="translate(944.47,1189.43) rotate(-4.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="30"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se descubre.</text>
+    <text
+      transform="translate(2055.25,421.05) rotate(-5.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="32"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1543.19,925.33) rotate(0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Con balas, con hambre, con olvido</text>
+    <text
+      transform="translate(236.89,1188.05) rotate(-1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Española no &quot;cayó&quot;. Fue</text>
+    <text
+      transform="translate(1213.74,1789.71) rotate(-2.1)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="20"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >eufemismo para</text>
+    <text
+      transform="translate(932.15,599.10) rotate(-0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Las fábricas</text>
+    <text
+      transform="translate(689.13,471.80) rotate(0.4)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="39"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >está abierto.</text>
+    <text
+      transform="translate(1905.94,2059.00) rotate(2.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="27"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >La tragedia</text>
+    <text
+      transform="translate(1698.96,1937.30) rotate(-1.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="35"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >lo veas como tragedia. La tragedia</text>
+    <text
+      transform="translate(389.31,544.03) rotate(-2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la caída, sabías, no había problema.</text>
+    <text
+      transform="translate(1395.30,1890.93) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No</text>
+    <text
+      transform="translate(1780.70,1133.52) rotate(-1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Fue</text>
+    <text
+      transform="translate(1653.24,1521.12) rotate(-2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >consuela.</text>
+    <text
+      transform="translate(300.61,1712.67) rotate(0.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="21"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Eso es</text>
+    <text
+      transform="translate(1832.58,1584.76) rotate(-1.1)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="25"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Heredamos</text>
+    <text
+      transform="translate(1975.25,300.51) rotate(1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Los</text>
+    <text
+      transform="translate(1504.34,652.61) rotate(-5.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="20"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que le toca</text>
+    <text
+      transform="translate(192.21,1887.26) rotate(3.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="35"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Un</text>
+    <text
+      transform="translate(1631.81,806.46) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >después</text>
+    <text
+      transform="translate(229.98,1143.84) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(497.50,489.93) rotate(-0.4)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="31"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >sacrificio</text>
+    <text
+      transform="translate(384.54,1972.68) rotate(-1.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="27"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >luz del día.</text>
+    <text
+      transform="translate(264.61,1886.98) rotate(0.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="18"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tuvieron</text>
+    <text
+      transform="translate(1099.23,429.23) rotate(2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El código está abierto. Contribuye.</text>
+    <text
+      transform="translate(1856.54,1076.05) rotate(-5.2)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="29"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >toca a</text>
+    <text
+      transform="translate(193.44,2004.64) rotate(-2.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Española no</text>
+    <text
+      transform="translate(1864.31,327.91) rotate(-1.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="37"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de mayo</text>
+    <text
+      transform="translate(1812.48,185.69) rotate(-0.5)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="28"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >pasa</text>
+    <text
+      transform="translate(1841.77,497.51) rotate(0.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="22"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >supervivencia, después la</text>
+    <text
+      transform="translate(262.87,1291.67) rotate(-2.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >No queremos mandar</text>
+    <text
+      transform="translate(651.97,514.22) rotate(-4.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="24"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Los</text>
+    <text
+      transform="translate(1696.69,1866.08) rotate(2.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="28"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de una novena planta. La gravedad no distingue</text>
+    <text
+      transform="translate(1524.01,218.78) rotate(-1.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="21"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Computar cuesta cuerpos.</text>
+    <text
+      transform="translate(1353.83,646.33) rotate(-0.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="35"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no son</text>
+    <text
+      transform="translate(1243.92,213.38) rotate(3.3)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="43"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >está</text>
+    <text
+      transform="translate(1519.75,774.62) rotate(-1.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="34"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >cuando</text>
+    <text
+      transform="translate(1819.40,1751.79) rotate(-4.5)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="40"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la gravedad decide</text>
+    <text
+      transform="translate(1987.96,190.31) rotate(-2.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="25"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se extrae, se</text>
+    <text
+      transform="translate(1183.50,2049.86) rotate(-0.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="47"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Te fuiste</text>
+    <text
+      transform="translate(229.21,1142.73) rotate(-4.9)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="45"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que mande</text>
+    <text
+      transform="translate(2038.42,695.73) rotate(2.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >para que</text>
+    <text
+      transform="translate(846.33,553.28) rotate(3.9)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="25"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >utopías. Son</text>
+    <text
+      transform="translate(1649.50,830.08) rotate(-1.8)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="35"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se predice. Se construye. El</text>
+    <text
+      transform="translate(246.11,350.00) rotate(-3.5)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="22"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >F.A.R.O.</text>
+    <text
+      transform="translate(1870.21,783.62) rotate(-1.6)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="38"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de muerte natural.</text>
+    <text
+      transform="translate(492.30,1889.13) rotate(4.7)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="23"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >raras viene de China. Las fábricas de</text>
+    <text
+      transform="translate(544.26,1301.38) rotate(-1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >más listo sino el que tuvo</text>
+    <text
+      transform="translate(541.84,1477.66) rotate(0.8)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="33"
+      fill="#FFFFFF"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el</text>
+    <text
+      transform="translate(1644.89,2077.10) rotate(1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >París no &quot;fracasó&quot;. Fue</text>
+    <text
+      transform="translate(249.61,450.29) rotate(-0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no</text>
+    <text
+      transform="translate(1613.11,482.22) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="21"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y te tiraste a la mar. Saltaste adoptando</text>
+    <text
+      transform="translate(814.40,417.41) rotate(-0.5)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="38"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de cada bit hay</text>
+    <text
+      transform="translate(1856.61,283.59) rotate(-1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >máquinas de silicio determinará qué arquitecturas</text>
+    <text
+      transform="translate(236.95,1246.51) rotate(0.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >es inevitable. La política</text>
+    <text
+      transform="translate(1605.41,2030.79) rotate(-1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Comuna de</text>
+    <text
+      transform="translate(126.78,2043.33) rotate(0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hay</text>
+    <text
+      transform="translate(597.86,1201.32) rotate(1.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="47"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no</text>
+    <text
+      transform="translate(829.65,966.73) rotate(-4.8)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="32"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de supervivencia, después la</text>
+    <text
+      transform="translate(601.47,2050.44) rotate(-1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un mundo perceptivo para pasar a formar parte</text>
+    <text
+      transform="translate(90.74,775.87) rotate(-2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tapas</text>
+    <text
+      transform="translate(269.27,1706.74) rotate(-1.1)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >revocable. Consenso asambleario.</text>
+    <text
+      transform="translate(1831.74,1152.94) rotate(-1.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="35"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El enemigo prefiere</text>
+    <text
+      transform="translate(276.49,1526.90) rotate(-2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >disco</text>
+    <text
+      transform="translate(436.41,156.87) rotate(-2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Española</text>
+    <text
+      transform="translate(827.74,669.34) rotate(5.6)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="28"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >lugar,</text>
+    <text
+      transform="translate(234.52,327.23) rotate(3.8)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="34"
+      fill="#CC8844"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tienen: la</text>
+    <text
+      transform="translate(266.17,508.45) rotate(0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Allende no &quot;fracasó&quot;. Fue bombardeado.</text>
+    <text
+      transform="translate(1868.80,1336.42) rotate(-3.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="49"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >chaqueta</text>
+    <text
+      transform="translate(903.88,1539.66) rotate(0.1)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="32"
+      fill="#F0E6D2"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >arrecifes, saludaste al disco</text>
+    <text
+      transform="translate(1940.64,1099.52) rotate(-3.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Computar cuesta cuerpos.</text>
+    <text
+      transform="translate(225.41,366.27) rotate(-0.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hay un cuerpo. Debajo de</text>
+    <text
+      transform="translate(1287.75,1057.78) rotate(-1.3)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="19"
+      fill="#AA6633"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que luchan por</text>
+    <text
+      transform="translate(282.96,717.95) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ruidoso y</text>
+    <text
+      transform="translate(1852.45,397.42) rotate(2.0)"
+      font-family="Georgia"
+      font-weight="bold"
+      font-size="32"
+      fill="#DDCCAA"
+      opacity="0.95"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y accionistas pero el</text>
+    <text
+      transform="translate(1004.55,1885.41) rotate(1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >futuro no</text>
+    <text
+      transform="translate(1943.79,1562.54) rotate(5.0)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="33"
+      fill="#DDAA77"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >su</text>
+    <text
+      transform="translate(1835.74,1421.00) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#999977"
+      opacity="0.45"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la coartada del</text>
+    <text
+      transform="translate(297.15,1847.91) rotate(2.4)"
+      font-family="Times New Roman"
+      font-weight="normal"
+      font-size="26"
+      fill="#EE9955"
+      opacity="0.8"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >generosos y nobles mis hijos me</text>
+  </g>
+</svg>
