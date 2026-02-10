@@ -1,0 +1,1280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="2130" height="697"
+     viewBox="0 0 2130 697">
+  <defs>
+    <clipPath id="wall-clip">
+      <polygon points="40.96,40.96 2088.96,40.96 1064.96,655.36" />
+    </clipPath>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="100%" height="100%" fill="#1A1A1A" />
+
+  <!-- Borde del polígono -->
+  <path d="M40.96,40.96 L2088.96,40.96 L1064.96,655.36 Z" fill="none" stroke="#444" stroke-width="2" />
+
+  <!-- Texto recortado al polígono -->
+  <g clip-path="url(#wall-clip)">
+    <text
+      transform="translate(1323.44,473.05) rotate(0.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los</text>
+    <text
+      transform="translate(906.12,140.95) rotate(-0.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="38"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >todo aquello que leía en</text>
+    <text
+      transform="translate(1428.06,192.33) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(923.68,439.08) rotate(2.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >madrugador y amigo</text>
+    <text
+      transform="translate(1786.03,153.53) rotate(-1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1671.27,92.36) rotate(-1.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="24"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >le secó</text>
+    <text
+      transform="translate(960.91,292.69) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1107.69,514.20) rotate(-2.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mozo de campo</text>
+    <text
+      transform="translate(1012.47,187.32) rotate(4.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >así, del poco dormir y del mucho</text>
+    <text
+      transform="translate(1429.06,132.29) rotate(-1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de encantamentos como de pendencias, batallas,</text>
+    <text
+      transform="translate(1083.09,249.51) rotate(0.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="34"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >quiero acordarme, no ha mucho tiempo</text>
+    <text
+      transform="translate(1333.81,61.41) rotate(-0.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el celebro de manera que vino</text>
+    <text
+      transform="translate(372.20,85.80) rotate(0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(582.78,215.49) rotate(1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un lugar de</text>
+    <text
+      transform="translate(1247.89,409.35) rotate(-3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de los cuarenta y una</text>
+    <text
+      transform="translate(1387.21,318.97) rotate(1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(823.83,361.61) rotate(-1.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >las fiestas,</text>
+    <text
+      transform="translate(1941.07,84.08) rotate(-3.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="28"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1281.42,443.61) rotate(0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >algo más vaca que</text>
+    <text
+      transform="translate(526.23,303.66) rotate(0.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1479.99,286.59) rotate(1.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="24"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >carnero,</text>
+    <text
+      transform="translate(1075.51,311.90) rotate(-1.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="30"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >calzas de velludo para las fiestas, con</text>
+    <text
+      transform="translate(615.48,300.59) rotate(1.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >aun</text>
+    <text
+      transform="translate(1759.94,73.79) rotate(1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que leía</text>
+    <text
+      transform="translate(674.05,73.41) rotate(-1.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los ratos</text>
+    <text
+      transform="translate(1556.73,212.05) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1057.37,355.80) rotate(-0.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de lo</text>
+    <text
+      transform="translate(1022.97,380.59) rotate(-3.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="24"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >amigo de la</text>
+    <text
+      transform="translate(429.28,226.97) rotate(-3.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >aun</text>
+    <text
+      transform="translate(992.50,527.48) rotate(2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >poco</text>
+    <text
+      transform="translate(544.41,101.67) rotate(-3.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de carnes, enjuto</text>
+    <text
+      transform="translate(1387.57,361.73) rotate(0.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >nombre no quiero acordarme, no ha</text>
+    <text
+      transform="translate(1091.16,459.76) rotate(0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="40"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y del</text>
+    <text
+      transform="translate(1488.24,175.61) rotate(4.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >En un lugar de</text>
+    <text
+      transform="translate(690.36,271.64) rotate(-0.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="28"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tanta</text>
+    <text
+      transform="translate(1674.06,157.20) rotate(-4.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(531.18,69.19) rotate(-1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y una sobrina que</text>
+    <text
+      transform="translate(1089.02,574.47) rotate(-1.6)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="51"
+      fill="#FFFFFF"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que</text>
+    <text
+      transform="translate(951.41,484.24) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >acordarme, no</text>
+    <text
+      transform="translate(1016.83,75.23) rotate(1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >cuyo nombre no quiero</text>
+    <text
+      transform="translate(789.15,93.32) rotate(0.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que leía en los libros, así</text>
+    <text
+      transform="translate(264.22,115.03) rotate(2.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="25"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >algún</text>
+    <text
+      transform="translate(664.67,330.19) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del</text>
+    <text
+      transform="translate(803.46,398.72) rotate(-2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >pendencias,</text>
+    <text
+      transform="translate(174.31,51.92) rotate(1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1715.69,111.48) rotate(-0.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en astillero, adarga antigua,</text>
+    <text
+      transform="translate(479.65,131.27) rotate(4.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el celebro</text>
+    <text
+      transform="translate(1542.05,258.99) rotate(-1.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="35"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >perder</text>
+    <text
+      transform="translate(931.75,399.21) rotate(-4.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un</text>
+    <text
+      transform="translate(1370.70,445.04) rotate(-3.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Y</text>
+    <text
+      transform="translate(1343.51,100.73) rotate(1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >astillero, adarga antigua, rocín flaco y</text>
+    <text
+      transform="translate(599.92,262.97) rotate(-1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los días</text>
+    <text
+      transform="translate(219.11,83.52) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >adarga antigua,</text>
+    <text
+      transform="translate(1221.53,505.45) rotate(-1.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un lugar de la</text>
+    <text
+      transform="translate(364.16,200.96) rotate(-1.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >heridas,</text>
+    <text
+      transform="translate(882.84,58.50) rotate(1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >plaza que</text>
+    <text
+      transform="translate(1884.03,68.23) rotate(4.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1760.53,196.17) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1187.44,554.28) rotate(-3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1600.54,205.42) rotate(-2.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >años. Era de</text>
+    <text
+      transform="translate(517.14,177.94) rotate(1.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(324.91,157.66) rotate(4.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(509.25,289.86) rotate(5.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >lo</text>
+    <text
+      transform="translate(1087.89,420.18) rotate(0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los</text>
+    <text
+      transform="translate(700.99,375.73) rotate(-3.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="30"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no</text>
+    <text
+      transform="translate(623.10,372.13) rotate(-1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >así</text>
+    <text
+      transform="translate(728.67,416.66) rotate(0.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(320.39,51.36) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1557.77,75.65) rotate(-3.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1150.74,360.88) rotate(2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(985.48,571.11) rotate(-0.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="35"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la</text>
+    <text
+      transform="translate(1510.99,321.09) rotate(-3.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(890.17,397.53) rotate(3.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >poco</text>
+    <text
+      transform="translate(557.74,319.75) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >fiestas,</text>
+    <text
+      transform="translate(1678.85,238.72) rotate(0.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="32"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en</text>
+    <text
+      transform="translate(1573.24,319.67) rotate(0.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >con</text>
+    <text
+      transform="translate(1722.51,222.66) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >no</text>
+    <text
+      transform="translate(1595.72,164.08) rotate(-0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >leía</text>
+    <text
+      transform="translate(682.19,311.97) rotate(-1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1618.24,289.11) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1244.49,145.62) rotate(0.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que leía</text>
+    <text
+      transform="translate(1459.76,338.88) rotate(2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1762.58,56.35) rotate(1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(2011.07,59.68) rotate(-3.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la</text>
+    <text
+      transform="translate(660.76,387.34) rotate(-2.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se</text>
+    <text
+      transform="translate(1520.06,151.65) rotate(0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >adarga antigua, rocín flaco</text>
+    <text
+      transform="translate(1216.96,347.88) rotate(-2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Una olla</text>
+    <text
+      transform="translate(620.09,342.92) rotate(-3.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >fantasía</text>
+    <text
+      transform="translate(496.40,272.32) rotate(-0.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >su</text>
+    <text
+      transform="translate(1984.90,87.21) rotate(2.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1299.34,280.50) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de pendencias, batallas, desafíos, heridas,</text>
+    <text
+      transform="translate(1185.41,458.88) rotate(-0.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >una</text>
+    <text
+      transform="translate(1640.96,51.98) rotate(0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(490.99,235.39) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >a</text>
+    <text
+      transform="translate(1094.85,278.45) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del</text>
+    <text
+      transform="translate(911.21,553.09) rotate(0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1786.13,53.19) rotate(1.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1834.59,141.86) rotate(1.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >casi</text>
+    <text
+      transform="translate(1430.57,422.47) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(126.97,48.95) rotate(1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1642.01,268.48) rotate(0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(464.63,265.42) rotate(1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ama</text>
+    <text
+      transform="translate(801.55,66.69) rotate(2.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="20"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >vivía</text>
+    <text
+      transform="translate(362.04,166.03) rotate(1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >su</text>
+    <text
+      transform="translate(1060.02,622.86) rotate(-2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la</text>
+    <text
+      transform="translate(839.96,278.66) rotate(1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >poco dormir y del mucho</text>
+    <text
+      transform="translate(1004.54,602.08) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(974.32,103.07) rotate(1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tormentas y</text>
+    <text
+      transform="translate(1651.59,136.37) rotate(2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hidalgo, los ratos que</text>
+    <text
+      transform="translate(1414.92,407.00) rotate(1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(111.60,57.96) rotate(-0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >aun</text>
+    <text
+      transform="translate(1439.50,344.51) rotate(2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mozo de campo y plaza</text>
+    <text
+      transform="translate(750.36,63.13) rotate(-1.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="32"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(927.72,522.45) rotate(0.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1147.47,545.44) rotate(-1.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="37"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(530.94,267.77) rotate(1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(203.41,54.19) rotate(2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del mucho leer, se</text>
+    <text
+      transform="translate(420.43,53.74) rotate(-1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(896.46,530.73) rotate(2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >flaco</text>
+    <text
+      transform="translate(1916.81,122.34) rotate(1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >para</text>
+    <text
+      transform="translate(1568.46,297.62) rotate(0.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(200.71,121.44) rotate(-2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1282.52,342.88) rotate(-1.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >amigo de la</text>
+    <text
+      transform="translate(1541.50,350.53) rotate(-0.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1981.33,64.73) rotate(-1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1722.86,48.36) rotate(-1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >las</text>
+  </g>
+</svg>

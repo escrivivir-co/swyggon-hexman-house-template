@@ -1,0 +1,1650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="2130" height="1106"
+     viewBox="0 0 2130 1106">
+  <defs>
+    <clipPath id="wall-clip">
+      <polygon points="40.96,40.96 2088.96,40.96 2088.96,1064.96 40.96,1064.96" />
+    </clipPath>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="100%" height="100%" fill="#1A1A1A" />
+
+  <!-- Borde del polígono -->
+  <path d="M40.96,40.96 L2088.96,40.96 L2088.96,1064.96 L40.96,1064.96 Z" fill="none" stroke="#444" stroke-width="2" />
+
+  <!-- Texto recortado al polígono -->
+  <g clip-path="url(#wall-clip)">
+    <text
+      transform="translate(288.27,981.92) rotate(11.3)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="65"
+      fill="#FFFFFF"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1792.85,489.12) rotate(4.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >vivía un hidalgo de los de</text>
+    <text
+      transform="translate(1159.39,803.89) rotate(-0.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="37"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que carnero, salpicón las más</text>
+    <text
+      transform="translate(332.19,270.06) rotate(1.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los</text>
+    <text
+      transform="translate(799.18,285.62) rotate(-3.3)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="53"
+      fill="#FFFFFF"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >este sobredicho hidalgo, los ratos</text>
+    <text
+      transform="translate(1540.27,705.44) rotate(5.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="28"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >secó el celebro de manera que vino</text>
+    <text
+      transform="translate(566.00,815.31) rotate(-4.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="30"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que leía en los libros,</text>
+    <text
+      transform="translate(1887.42,922.27) rotate(3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >duelos y quebrantos</text>
+    <text
+      transform="translate(1144.32,693.74) rotate(-1.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de lo</text>
+    <text
+      transform="translate(1267.36,929.01) rotate(-2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >rostro, gran madrugador y amigo de la</text>
+    <text
+      transform="translate(1478.71,616.89) rotate(2.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >eran</text>
+    <text
+      transform="translate(1511.49,211.36) rotate(3.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(533.20,498.30) rotate(4.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="32"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >nombre no quiero acordarme, no ha mucho tiempo</text>
+    <text
+      transform="translate(335.30,581.76) rotate(-4.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los veinte, y un mozo</text>
+    <text
+      transform="translate(729.36,1008.25) rotate(-0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1703.93,651.18) rotate(-0.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la Mancha, de cuyo nombre</text>
+    <text
+      transform="translate(362.57,105.32) rotate(1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >para las fiestas, con sus pantuflos de lo</text>
+    <text
+      transform="translate(1038.11,387.81) rotate(3.4)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="65"
+      fill="#FFD700"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >gusto,</text>
+    <text
+      transform="translate(477.84,907.51) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mucho leer, se le</text>
+    <text
+      transform="translate(1646.08,834.49) rotate(-3.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >libros, así de encantamentos como</text>
+    <text
+      transform="translate(511.80,766.72) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1270.41,867.81) rotate(10.0)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="56"
+      fill="#FFFFFF"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que pasaba de los cuarenta y una</text>
+    <text
+      transform="translate(1518.50,130.33) rotate(1.2)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="60"
+      fill="#FFD700"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >carnes, enjuto de</text>
+    <text
+      transform="translate(704.69,163.01) rotate(-1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1239.29,527.81) rotate(0.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los viernes, algún</text>
+    <text
+      transform="translate(458.43,432.42) rotate(1.1)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="86"
+      fill="#FF4444"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >fiestas, con sus</text>
+    <text
+      transform="translate(1723.10,524.96) rotate(1.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de campo y plaza que así ensillaba el</text>
+    <text
+      transform="translate(458.54,705.09) rotate(-4.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="26"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de nuestro hidalgo con los cincuenta</text>
+    <text
+      transform="translate(1298.26,426.00) rotate(2.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que eran los más</text>
+    <text
+      transform="translate(1429.74,337.85) rotate(-2.4)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="64"
+      fill="#FF4444"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los viernes,</text>
+    <text
+      transform="translate(1866.29,433.47) rotate(-1.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1234.59,1001.19) rotate(4.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Tenía en su</text>
+    <text
+      transform="translate(219.26,815.38) rotate(2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >En un</text>
+    <text
+      transform="translate(551.93,190.17) rotate(-1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ejercicio de la caza y</text>
+    <text
+      transform="translate(1919.94,191.78) rotate(-1.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >sus pantuflos de lo</text>
+    <text
+      transform="translate(1180.41,64.47) rotate(-0.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >así, del poco dormir y del mucho</text>
+    <text
+      transform="translate(914.01,170.71) rotate(-3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >los sábados,</text>
+    <text
+      transform="translate(728.47,545.15) rotate(-2.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >celebro de manera que vino a perder</text>
+    <text
+      transform="translate(510.12,1033.57) rotate(-2.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tiempo</text>
+    <text
+      transform="translate(743.74,346.04) rotate(3.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(232.74,619.59) rotate(-1.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1491.60,758.97) rotate(-0.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de lo más</text>
+    <text
+      transform="translate(536.63,610.57) rotate(-0.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="31"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un</text>
+    <text
+      transform="translate(1643.67,427.95) rotate(-1.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="34"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del mucho leer, se le secó</text>
+    <text
+      transform="translate(1925.15,234.33) rotate(1.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Llenósele la fantasía de</text>
+    <text
+      transform="translate(821.98,101.41) rotate(3.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="30"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1996.58,352.30) rotate(2.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(299.57,909.34) rotate(-2.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >libros</text>
+    <text
+      transform="translate(843.00,715.21) rotate(-2.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1753.90,229.69) rotate(2.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >más noches,</text>
+    <text
+      transform="translate(754.82,676.25) rotate(0.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de caballerías, con</text>
+    <text
+      transform="translate(1924.79,374.27) rotate(-1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >todo aquello que leía</text>
+    <text
+      transform="translate(644.13,760.79) rotate(-3.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="35"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un mozo de campo y plaza que así</text>
+    <text
+      transform="translate(77.31,805.16) rotate(-2.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la</text>
+    <text
+      transform="translate(1707.06,324.46) rotate(-2.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1858.93,1000.31) rotate(3.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de la Mancha, de</text>
+    <text
+      transform="translate(1658.23,974.69) rotate(0.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >velludo</text>
+    <text
+      transform="translate(127.65,574.54) rotate(2.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >celebro</text>
+    <text
+      transform="translate(594.79,939.28) rotate(2.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >quiero acordarme, no ha mucho tiempo que</text>
+    <text
+      transform="translate(1928.98,110.15) rotate(2.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en los</text>
+    <text
+      transform="translate(1917.64,755.35) rotate(-2.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="37"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(729.99,77.26) rotate(0.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Era de complexión recia, seco</text>
+    <text
+      transform="translate(350.30,221.25) rotate(3.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del año,</text>
+    <text
+      transform="translate(240.43,77.51) rotate(-4.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="30"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1156.89,957.81) rotate(0.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en astillero, adarga antigua, rocín</text>
+    <text
+      transform="translate(1172.99,205.86) rotate(0.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="32"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se daba a leer</text>
+    <text
+      transform="translate(1621.59,1035.66) rotate(2.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="34"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que leía</text>
+    <text
+      transform="translate(1129.17,1038.71) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de nuestro hidalgo con los</text>
+    <text
+      transform="translate(364.78,181.27) rotate(-1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que vivía un hidalgo de</text>
+    <text
+      transform="translate(1072.12,500.63) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >calzas de</text>
+    <text
+      transform="translate(2035.43,686.80) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se</text>
+    <text
+      transform="translate(1117.27,118.82) rotate(2.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(159.78,355.87) rotate(0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >todo punto el</text>
+    <text
+      transform="translate(128.59,169.17) rotate(1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >secó el</text>
+    <text
+      transform="translate(908.40,217.17) rotate(2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >palomino de añadidura</text>
+    <text
+      transform="translate(1235.79,742.21) rotate(3.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1975.95,297.69) rotate(-0.9)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="49"
+      fill="#FFFFFF"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Era</text>
+    <text
+      transform="translate(270.37,668.56) rotate(1.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="40"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Llenósele</text>
+    <text
+      transform="translate(443.79,133.73) rotate(-2.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="32"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >todo punto el ejercicio de la caza y</text>
+    <text
+      transform="translate(495.36,79.91) rotate(-4.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1646.01,597.10) rotate(-4.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >fiestas, con sus pantuflos de lo mesmo,</text>
+    <text
+      transform="translate(1796.15,338.30) rotate(-3.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="24"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que no</text>
+    <text
+      transform="translate(236.56,791.60) rotate(1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el</text>
+    <text
+      transform="translate(1383.10,1025.66) rotate(-1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1448.09,513.48) rotate(0.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >nuestro hidalgo con los cincuenta años. Era</text>
+    <text
+      transform="translate(1260.21,631.48) rotate(10.4)"
+      font-family="Arial Black"
+      font-weight="bold"
+      font-size="90"
+      fill="#FFD700"
+      opacity="1"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ama que</text>
+    <text
+      transform="translate(1973.25,83.94) rotate(-3.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(160.52,732.51) rotate(-2.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >hidalgo</text>
+    <text
+      transform="translate(764.70,594.88) rotate(-0.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >las tres</text>
+    <text
+      transform="translate(724.16,354.17) rotate(0.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que pasaba de los cuarenta y una sobrina</text>
+    <text
+      transform="translate(1759.08,59.64) rotate(-2.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y un mozo de campo y</text>
+    <text
+      transform="translate(576.49,1024.21) rotate(1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1947.20,837.26) rotate(-1.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >la administración de</text>
+    <text
+      transform="translate(841.28,1043.50) rotate(0.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mozo de campo y</text>
+    <text
+      transform="translate(1905.25,960.60) rotate(2.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(579.26,868.53) rotate(0.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >tres</text>
+    <text
+      transform="translate(1107.31,458.52) rotate(-0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de algo más vaca que carnero,</text>
+    <text
+      transform="translate(758.04,622.38) rotate(-1.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >este sobredicho hidalgo, los ratos</text>
+    <text
+      transform="translate(1988.29,1023.63) rotate(-0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(400.62,344.56) rotate(-0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en astillero, adarga antigua,</text>
+    <text
+      transform="translate(1884.43,68.74) rotate(-0.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="39"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de la</text>
+    <text
+      transform="translate(1455.12,65.28) rotate(0.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="21"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >vaca que carnero, salpicón las</text>
+    <text
+      transform="translate(1774.35,786.35) rotate(2.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="31"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(79.08,858.56) rotate(-2.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1456.56,273.53) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ha mucho tiempo que vivía un</text>
+    <text
+      transform="translate(1994.64,168.96) rotate(-4.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="29"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(1719.09,271.00) rotate(1.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="26"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >años. Era de</text>
+    <text
+      transform="translate(467.07,872.27) rotate(2.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >con sus</text>
+    <text
+      transform="translate(1648.02,756.58) rotate(-0.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el celebro de</text>
+    <text
+      transform="translate(2037.68,221.45) rotate(-4.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del poco</text>
+    <text
+      transform="translate(1899.98,882.73) rotate(-0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >lanza</text>
+    <text
+      transform="translate(285.79,1041.69) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >palomino de añadidura los domingos, consumían</text>
+    <text
+      transform="translate(130.66,877.15) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >administración</text>
+    <text
+      transform="translate(1662.31,190.93) rotate(2.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(289.11,790.16) rotate(2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(187.12,839.95) rotate(-2.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que vivía un hidalgo</text>
+    <text
+      transform="translate(734.66,1052.53) rotate(-0.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >afición y gusto, que olvidó casi de</text>
+    <text
+      transform="translate(1348.68,228.76) rotate(-4.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="37"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el</text>
+    <text
+      transform="translate(991.09,1018.36) rotate(-2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >se le secó el</text>
+    <text
+      transform="translate(218.42,206.10) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y quebrantos los sábados, lantejas</text>
+    <text
+      transform="translate(136.98,274.87) rotate(2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >leer</text>
+    <text
+      transform="translate(1540.27,554.39) rotate(-1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en los libros, así de encantamentos</text>
+    <text
+      transform="translate(61.11,541.00) rotate(-4.9)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(555.57,981.00) rotate(-1.1)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(2005.28,875.82) rotate(1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >leer,</text>
+    <text
+      transform="translate(227.14,315.57) rotate(-2.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="12"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(2004.99,584.07) rotate(3.7)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >mucho</text>
+    <text
+      transform="translate(1992.36,642.16) rotate(1.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que pasaba</text>
+    <text
+      transform="translate(960.68,588.12) rotate(-1.0)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ocioso, que eran los más</text>
+    <text
+      transform="translate(1528.35,804.51) rotate(-2.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >honraba con su</text>
+    <text
+      transform="translate(2023.47,435.24) rotate(-3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="22"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de la</text>
+    <text
+      transform="translate(1916.22,555.94) rotate(1.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="27"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >ratos que</text>
+    <text
+      transform="translate(1750.84,680.85) rotate(-2.4)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(2029.21,522.43) rotate(-0.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="16"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y galgo</text>
+    <text
+      transform="translate(509.03,652.20) rotate(4.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="19"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un</text>
+    <text
+      transform="translate(1857.53,1050.18) rotate(-0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(451.05,649.81) rotate(2.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de cuyo nombre no</text>
+    <text
+      transform="translate(429.15,868.14) rotate(1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y los</text>
+    <text
+      transform="translate(1370.13,484.07) rotate(1.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de entresemana se honraba con su vellorí de</text>
+    <text
+      transform="translate(1618.76,791.37) rotate(4.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="20"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >de</text>
+    <text
+      transform="translate(1132.75,744.47) rotate(-1.5)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="37"
+      fill="#88BBFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >honraba</text>
+    <text
+      transform="translate(305.82,546.79) rotate(1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >así, del poco dormir y del mucho</text>
+    <text
+      transform="translate(64.78,306.90) rotate(2.4)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="36"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El</text>
+    <text
+      transform="translate(1885.43,340.30) rotate(0.8)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >Frisaba la</text>
+    <text
+      transform="translate(1583.33,936.63) rotate(-2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >libros, así de</text>
+    <text
+      transform="translate(130.99,666.97) rotate(0.3)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="23"
+      fill="#CCCCCC"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >enjuto</text>
+    <text
+      transform="translate(1227.26,566.55) rotate(-2.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >el</text>
+    <text
+      transform="translate(1419.92,1044.25) rotate(0.8)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="24"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >El Quijote</text>
+    <text
+      transform="translate(614.84,1000.35) rotate(-1.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="15"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >casa una ama</text>
+    <text
+      transform="translate(64.69,105.70) rotate(-3.2)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="33"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un</text>
+    <text
+      transform="translate(673.49,891.78) rotate(-1.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del mucho leer, se</text>
+    <text
+      transform="translate(943.94,127.54) rotate(0.2)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="19"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >del poco</text>
+    <text
+      transform="translate(982.25,621.56) rotate(4.0)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="18"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que</text>
+    <text
+      transform="translate(1789.90,310.34) rotate(-0.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="11"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >todo punto el</text>
+    <text
+      transform="translate(2043.41,1016.55) rotate(0.3)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >en su</text>
+    <text
+      transform="translate(1673.50,389.60) rotate(2.6)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="10"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y</text>
+    <text
+      transform="translate(1358.26,563.68) rotate(2.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="17"
+      fill="#AAAAAA"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >a leer libros de</text>
+    <text
+      transform="translate(157.30,250.18) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="18"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un lugar de la</text>
+    <text
+      transform="translate(2005.03,794.55) rotate(-1.1)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="16"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >un hidalgo</text>
+    <text
+      transform="translate(948.39,720.63) rotate(2.6)"
+      font-family="Georgia"
+      font-weight="normal"
+      font-size="25"
+      fill="#FFFFFF"
+      opacity="0.9"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >y un mozo</text>
+    <text
+      transform="translate(1734.14,1017.26) rotate(-2.5)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="17"
+      fill="#888888"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >que</text>
+    <text
+      transform="translate(202.76,908.28) rotate(-0.9)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="14"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >caza y aun la</text>
+    <text
+      transform="translate(113.02,52.53) rotate(-2.7)"
+      font-family="Courier New"
+      font-weight="normal"
+      font-size="13"
+      fill="#666666"
+      opacity="0.5"
+      text-anchor="middle"
+      dominant-baseline="central"
+    >carnero, salpicón</text>
+  </g>
+</svg>
